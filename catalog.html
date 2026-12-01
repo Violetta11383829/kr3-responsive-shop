@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Каталог товаров ShopProject.">
+<title>Каталог – ShopProject</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+<header class="site-header">
+<div class="container">
+<div class="site-header__bar">
+<a class="site-logo" href="index.html">ShopProject</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+</div>
+<nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+<ul class="site-nav__list">
+<li><a href="index.html">Главная</a></li>
+<li><a href="catalog.html" aria-current="page">Каталог</a></li>
+<li><a href="product.html">Карточка товара</a></li>
+<li><a href="order.html">Оформление заявки</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main" class="container">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li aria-current="page">Каталог</li></ol></nav>
+<h1>Каталог товаров</h1>
+<div class="catalog">
+<details class="filters">
+<summary>Фильтры</summary>
+<form action="#" method="get">
+<fieldset>
+<legend>Категория</legend>
+<label><input type="radio" name="category" value="all" checked> Все товары</label>
+<label><input type="radio" name="category" value="clothes"> Одежда</label>
+<label><input type="radio" name="category" value="accessories"> Аксессуары</label>
+</fieldset>
+<fieldset>
+<legend>Цена</legend>
+<div class="field"><label for="price-from">От, руб.</label><input id="price-from" name="price-from" type="number" min="0" inputmode="numeric" placeholder="0"></div>
+<div class="field"><label for="price-to">До, руб.</label><input id="price-to" name="price-to" type="number" min="0" inputmode="numeric" placeholder="10000"></div>
+</fieldset>
+<button class="button" type="submit">Применить</button>
+</form>
+</details>
+<section aria-labelledby="list-title">
+<h2 id="list-title">Все товары</h2>
+<ul class="products-grid products-grid--catalog">
+<li>
+<article class="product-card">
+<img src="images/hoodie-md.jpg" srcset="images/hoodie-sm.jpg 320w, images/hoodie-md.jpg 640w" sizes="(min-width: 1440px) 380px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" alt="Чёрное худи с белым гербом на груди" width="640" height="640">
+<div class="product-card__body">
+<h3>Худи</h3>
+<p>Стильное и комфортное худи для повседневного гардероба, прогулок и активного отдыха. Мягкий трикотаж с начесом.</p>
+<p class="product-card__price">3500 руб.</p>
+<div class="product-card__actions">
+<a class="button button--secondary" href="product.html">Подробнее</a>
+<button class="button" type="button" data-order="Худи">Заказать</button>
+</div>
+</div>
+</article>
+</li><li>
+<article class="product-card">
+<img src="images/jacket-md.jpg" srcset="images/jacket-sm.jpg 320w, images/jacket-md.jpg 640w" sizes="(min-width: 1440px) 380px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" alt="Чёрная куртка-оверсайз с капюшоном" width="640" height="640" loading="lazy">
+<div class="product-card__body">
+<h3>Куртка</h3>
+<p>Стильная куртка-оверсайз унисекс свободного кроя. Подходит для уличного стиля, спорта и повседневной носки.</p>
+<p class="product-card__price">7000 руб.</p>
+<div class="product-card__actions">
+<a class="button button--secondary" href="product.html">Подробнее</a>
+<button class="button" type="button" data-order="Куртка">Заказать</button>
+</div>
+</div>
+</article>
+</li><li>
+<article class="product-card">
+<img src="images/backpack-md.jpg" srcset="images/backpack-sm.jpg 320w, images/backpack-md.jpg 447w" sizes="(min-width: 1440px) 380px, (min-width: 1024px) 30vw, (min-width: 640px) 45vw, 100vw" alt="Чёрный городской рюкзак с узором" width="447" height="447" loading="lazy">
+<div class="product-card__body">
+<h3>Рюкзак</h3>
+<p>Универсальный городской рюкзак для работы, учёбы и повседневных поездок: лаконичный дизайн и высокая вместительность.</p>
+<p class="product-card__price">4000 руб.</p>
+<div class="product-card__actions">
+<a class="button button--secondary" href="product.html">Подробнее</a>
+<button class="button" type="button" data-order="Рюкзак">Заказать</button>
+</div>
+</div>
+</article>
+</li>
+</ul>
+</section>
+</div>
+</main>
+
+<footer class="site-footer">
+<div class="container site-footer__inner">
+<p>&copy; 2026 ShopProject. Учебный проект.</p>
+<p>Чижова Виолетта, ЭФБО-13-25 · <a href="contacts.html">Контакты</a></p>
+</div>
+</footer>
+
+<dialog class="modal" id="order-dialog" aria-labelledby="dialog-title">
+<h2 id="dialog-title">Заявка: <span id="dialog-product">товар</span></h2>
+<form class="form" data-demo>
+<div class="form-grid">
+<div class="field"><label for="d-name">Имя</label><input id="d-name" name="name" type="text" autocomplete="given-name" required></div>
+<div class="field"><label for="d-email">E-mail</label><input id="d-email" name="email" type="email" autocomplete="email" placeholder="example@mail.ru" required></div>
+<div class="field field--full"><label for="d-comment">Комментарий</label><textarea id="d-comment" name="comment" rows="3"></textarea></div>
+</div>
+<div class="form-actions">
+<button class="button button--secondary" type="button" data-close>Закрыть</button>
+<button class="button" type="submit">Отправить</button>
+</div>
+<p class="form-status" role="status" hidden></p>
+</form>
+</dialog>
+
+</body>
+</html>

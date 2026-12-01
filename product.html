@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Карточка товара: худи.">
+<title>Худи – ShopProject</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к основному содержимому</a>
+
+<header class="site-header">
+<div class="container">
+<div class="site-header__bar">
+<a class="site-logo" href="index.html">ShopProject</a>
+<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Меню</button>
+</div>
+<nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+<ul class="site-nav__list">
+<li><a href="index.html">Главная</a></li>
+<li><a href="catalog.html">Каталог</a></li>
+<li><a href="product.html" aria-current="page">Карточка товара</a></li>
+<li><a href="order.html">Оформление заявки</a></li>
+<li><a href="contacts.html">Контакты</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main" class="container">
+<nav class="breadcrumbs" aria-label="Хлебные крошки"><ol><li><a href="index.html">Главная</a></li><li><a href="catalog.html">Каталог</a></li><li aria-current="page">Худи</li></ol></nav>
+<div class="product">
+<div class="product__image">
+<picture>
+<source type="image/webp" srcset="images/hoodie-sm.webp 320w, images/hoodie-md.webp 640w" sizes="(min-width: 768px) 50vw, 100vw">
+<img src="images/hoodie-md.jpg" srcset="images/hoodie-sm.jpg 320w, images/hoodie-md.jpg 640w" sizes="(min-width: 768px) 50vw, 100vw" alt="Чёрное худи с белым гербом на груди" width="640" height="640">
+</picture>
+</div>
+<div>
+<h1>Худи</h1>
+<p class="product__price">3500 руб.</p>
+<p>Стильное и комфортное худи для повседневного гардероба, прогулок и активного отдыха. Мягкий трикотаж с начесом приятен к телу, сохраняет тепло и позволяет коже дышать.</p>
+<h2>Характеристики</h2>
+<dl class="specs">
+<dt>Материал</dt><dd>хлопок 80%, полиэстер 20%</dd>
+<dt>Цвет</dt><dd>чёрный</dd>
+<dt>Наличие</dt><dd>в наличии</dd>
+</dl>
+<a class="button" href="order.html">Оформить заявку</a>
+</div>
+</div>
+<section class="section" aria-labelledby="size-title">
+<h2 id="size-title">Таблица размеров</h2>
+<div class="table-wrapper">
+<table class="product-table">
+<caption>Размеры худи в сантиметрах</caption>
+<thead><tr><th scope="col">Размер</th><th scope="col">Длина, см</th><th scope="col">Ширина, см</th><th scope="col">Рукав, см</th></tr></thead>
+<tbody>
+<tr><th scope="row">S</th><td data-label="Длина, см">66</td><td data-label="Ширина, см">54</td><td data-label="Рукав, см">60</td></tr>
+<tr><th scope="row">M</th><td data-label="Длина, см">68</td><td data-label="Ширина, см">57</td><td data-label="Рукав, см">61</td></tr>
+<tr><th scope="row">L</th><td data-label="Длина, см">70</td><td data-label="Ширина, см">60</td><td data-label="Рукав, см">62</td></tr>
+<tr><th scope="row">XL</th><td data-label="Длина, см">72</td><td data-label="Ширина, см">63</td><td data-label="Рукав, см">63</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container site-footer__inner">
+<p>&copy; 2026 ShopProject. Учебный проект.</p>
+<p>Чижова Виолетта, ЭФБО-13-25 · <a href="contacts.html">Контакты</a></p>
+</div>
+</footer>
+
+</body>
+</html>

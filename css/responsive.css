@@ -1,0 +1,58 @@
+/* ===== responsive.css: адаптивные стили (Mobile First, min-width) =====
+   Подключается ПОСЛЕ style.css, чтобы переопределять базовые правила.
+   Точки перелома: 640px, 768px, 1024px, 1440px. */
+
+/* Небольшие экраны и крупные телефоны */
+@media (min-width: 640px) {
+  h1 { font-size: 2.1rem; }
+  .products-grid { grid-template-columns: repeat(2, 1fr); }
+  .advantages { grid-template-columns: repeat(2, 1fr); }
+
+  /* Таблица: обычный вид с прокруткой внутри контейнера */
+  .product-table { display: table; min-width: 34rem; }
+  .product-table thead { position: static; width: auto; height: auto; overflow: visible; clip-path: none; display: table-header-group; }
+  .product-table tbody { display: table-row-group; }
+  .product-table tr { display: table-row; padding: 0; border-top: 0; }
+  .product-table th, .product-table td { display: table-cell; padding: .75rem; border-top: 1px solid var(--color-border); }
+  .product-table td::before { content: none; }
+  .product-table caption { display: table-caption; width: auto; }
+}
+
+/* Планшет */
+@media (min-width: 768px) {
+  /* Навигация: бургер скрывается, меню в одну строку (Flexbox) */
+  .js .nav-toggle { display: none; }
+  .js .site-nav, .js .site-nav.is-open { display: block; }
+  .site-nav__list { flex-direction: row; flex-wrap: wrap; gap: .25rem; padding: 0; }
+  .site-nav__list a { padding: .75rem 1rem; }
+
+  main { padding-block: 2rem 3rem; }
+  .hero { padding: 3rem 2.5rem; }
+  .advantages { grid-template-columns: repeat(3, 1fr); }
+
+  /* Формы: две колонки */
+  .form { padding: 1.5rem; }
+  .form-grid { grid-template-columns: repeat(2, 1fr); }
+  .field--full { grid-column: 1 / -1; }
+
+  .product { grid-template-columns: 1fr 1fr; align-items: start; }
+  .contacts { grid-template-columns: 1fr 1fr; align-items: start; }
+
+  .site-footer__inner { flex-direction: row; justify-content: space-between; align-items: center; }
+}
+
+/* Небольшой десктоп */
+@media (min-width: 1024px) {
+  .catalog { grid-template-columns: 16rem 1fr; align-items: start; }
+  .filters summary { pointer-events: none; cursor: default; }
+  .products-grid--catalog { grid-template-columns: repeat(2, 1fr); }
+  .products-grid--home { grid-template-columns: repeat(3, 1fr); }
+  .product { gap: 2.5rem; }
+}
+
+/* Широкий десктоп */
+@media (min-width: 1440px) {
+  .container { width: min(100% - 4rem, 80rem); }
+  html { font-size: 106.25%; }
+  .products-grid--catalog { grid-template-columns: repeat(3, 1fr); }
+}
