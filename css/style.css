@@ -15,3 +15,18 @@ dialog.modal{width:min(92vw,32rem);max-height:90vh;overflow:auto;padding:1.4rem;
 /* Локальные фотографии коллекции VIOÉ */
 .product-card__image{width:100%;aspect-ratio:4/4.5;background-image:url('../images/vioe-products.webp');background-size:500% 300%;background-repeat:no-repeat;background-color:#f4eae7;background-position:0% 0%}
 .product-detail-image{width:100%;aspect-ratio:4/4.5;border-radius:20px;background-image:url('../images/vioe-products.webp');background-size:500% 300%;background-position:100% 0%;background-repeat:no-repeat;background-color:#f4eae7}
+
+
+/* Чёткие отдельные фото вместо маленьких фрагментов общего коллажа */
+.product-card__image[style*="background-position:25% 0%"]{
+  background-image:url('../images/jacket-md.webp');background-size:cover;background-position:center;background-repeat:no-repeat;
+}
+.product-card__image[style*="background-position:100% 0%"]{
+  background-image:url('../images/hoodie-md.webp');background-size:cover;background-position:center;background-repeat:no-repeat;
+}
+.product-card__image[style*="background-position:0% 100%"]{
+  background-image:url('../images/backpack-md.webp');background-size:cover;background-position:center;background-repeat:no-repeat;
+}
+.product-detail-image{
+  background-image:url('../images/hoodie-md.webp');background-size:cover;background-position:center;background-repeat:no-repeat;
+}
